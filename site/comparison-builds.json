@@ -1,24 +1,24 @@
 {
   "compiler": {
-    "baseRevision": "f7d29bd9",
-    "binarySha256": "8ff44fabb92c949e68240ce6541038fd52e2f3c04d1a9ac470031e4238541c3a",
-    "hasLocalSourceChanges": true
+    "baseRevision": "3cbdfd53",
+    "binarySha256": "53867299fb54d3d46cfeea0889b202050dac90f85224ed821031d048285465a1",
+    "hasLocalSourceChanges": false
   },
   "machine": {
-    "cpu": "AMD EPYC 7763 64-Core Processor",
-    "logicalCpus": 8,
-    "memoryGiB": 15.6,
-    "os": "Linux-7.0.0-1014-azure-x86_64-with-glibc2.39",
-    "node": "v20.19.0"
+    "cpu": "Apple M3 Pro",
+    "logicalCpus": 12,
+    "memoryGiB": 18,
+    "os": "darwin-27.2.0-arm64",
+    "node": "v26.13.0"
   },
   "lilscript": [
     {
       "library": "zodlil",
       "objective": "raw",
       "command": [
-        "/home/azureuser/lilscript-rebuild-reports/2026-10-03-pages/bin/lilscript",
+        "/Users/yeargun/lilscript/target/release/lilscript",
         "--config",
-        "/home/azureuser/lilscript-rebuild-reports/2026-10-03-pages/configs/zodlil-raw.toml",
+        "/var/folders/vf/53n3jwf51hn88prktllrbjcc0000gn/T/lil-fleet-zodlil-VYWSdD/lilscript-raw.toml",
         "--target",
         "js-module",
         "--mode",
@@ -26,29 +26,31 @@
         "--jobs",
         "1",
         "--out-dir",
-        "/home/azureuser/lilscript-rebuild-reports/2026-10-03-pages/artifacts/zodlil/raw",
+        "/var/folders/vf/53n3jwf51hn88prktllrbjcc0000gn/T/lil-fleet-zodlil-VYWSdD/out-compat-raw",
         "--explain",
         "json",
         "--cache",
         "off",
         "--logical-work",
-        "2000000000"
+        "16000000000"
       ],
-      "wallSeconds": 12.687424546998955,
+      "wallSeconds": 10.699138792,
       "returncode": 0,
-      "compilerSha256": "8ff44fabb92c949e68240ce6541038fd52e2f3c04d1a9ac470031e4238541c3a",
-      "configSha256": "6528e69627d7b979dc8398cf9c5fbf0e9e0ece3ce3358847abe6733bccf5a988",
-      "measuredAt": "2026-10-02T22:53:28.648045+00:00",
-      "outputSha256": "fd27a676202f2bebe414234f15223728a5a68bc1f0aaa8e477d39392155b33cd",
-      "raw": 87282
+      "compilerSha256": "53867299fb54d3d46cfeea0889b202050dac90f85224ed821031d048285465a1",
+      "configSha256": "e1ddf7f078336421e9bb8cb8ccfa0d445c5c4c453acfdf09a2605d6165be2958",
+      "measuredAt": "2026-11-28T11:29:26.999Z",
+      "outputSha256": "57e29b4b596c4f26936a6cf4527b2240f09cca5f30d7a221599a30c397d47b17",
+      "raw": 87104,
+      "gzip9": 33209,
+      "brotli11": 29542
     },
     {
       "library": "zodlil",
       "objective": "gzip",
       "command": [
-        "/home/azureuser/lilscript-rebuild-reports/2026-10-03-pages/bin/lilscript",
+        "/Users/yeargun/lilscript/target/release/lilscript",
         "--config",
-        "/home/azureuser/lilscript-rebuild-reports/2026-10-03-pages/configs/zodlil-gzip.toml",
+        "/var/folders/vf/53n3jwf51hn88prktllrbjcc0000gn/T/lil-fleet-zodlil-VYWSdD/lilscript-gzip.toml",
         "--target",
         "js-module",
         "--mode",
@@ -56,29 +58,31 @@
         "--jobs",
         "1",
         "--out-dir",
-        "/home/azureuser/lilscript-rebuild-reports/2026-10-03-pages/artifacts/zodlil/gzip",
+        "/var/folders/vf/53n3jwf51hn88prktllrbjcc0000gn/T/lil-fleet-zodlil-VYWSdD/out-compat-gzip",
         "--explain",
         "json",
         "--cache",
         "off",
         "--logical-work",
-        "2000000000"
+        "16000000000"
       ],
-      "wallSeconds": 11.78674253400095,
+      "wallSeconds": 87.703878417,
       "returncode": 0,
-      "compilerSha256": "8ff44fabb92c949e68240ce6541038fd52e2f3c04d1a9ac470031e4238541c3a",
-      "configSha256": "e772fd7d99ee48cce291bab06416076542e8d9422875122741d0653e755f3a90",
-      "measuredAt": "2026-10-02T22:53:40.455338+00:00",
-      "outputSha256": "8b6fdadefd2532e9962b6407fc8c9c3d3c0bfed438264663e2f4689f0dfd1d07",
-      "raw": 92805
+      "compilerSha256": "53867299fb54d3d46cfeea0889b202050dac90f85224ed821031d048285465a1",
+      "configSha256": "73c0d6bca903704ef0db0857ff763d4cad59368d20e50c2fa2462d5b23c49d98",
+      "measuredAt": "2026-11-28T11:29:26.999Z",
+      "outputSha256": "5af6e6a5134d2a801a3aa20eeeb0287c232f2e867b4b10db869181c40e85f1bb",
+      "raw": 92646,
+      "gzip9": 31931,
+      "brotli11": 28458
     },
     {
       "library": "zodlil",
       "objective": "brotli",
       "command": [
-        "/home/azureuser/lilscript-rebuild-reports/2026-10-03-pages/bin/lilscript",
+        "/Users/yeargun/lilscript/target/release/lilscript",
         "--config",
-        "/home/azureuser/lilscript-rebuild-reports/2026-10-03-pages/configs/zodlil-brotli.toml",
+        "/var/folders/vf/53n3jwf51hn88prktllrbjcc0000gn/T/lil-fleet-zodlil-VYWSdD/lilscript-brotli.toml",
         "--target",
         "js-module",
         "--mode",
@@ -86,21 +90,23 @@
         "--jobs",
         "1",
         "--out-dir",
-        "/home/azureuser/lilscript-rebuild-reports/2026-10-03-pages/artifacts/zodlil/brotli",
+        "/var/folders/vf/53n3jwf51hn88prktllrbjcc0000gn/T/lil-fleet-zodlil-VYWSdD/out-compat-brotli",
         "--explain",
         "json",
         "--cache",
         "off",
         "--logical-work",
-        "2000000000"
+        "16000000000"
       ],
-      "wallSeconds": 19.05108135900082,
+      "wallSeconds": 15.660350083,
       "returncode": 0,
-      "compilerSha256": "8ff44fabb92c949e68240ce6541038fd52e2f3c04d1a9ac470031e4238541c3a",
-      "configSha256": "0b3ec1393dda458d5b6684091d10618b6b4de7e59bd5dab70de7289ca5857ab2",
-      "measuredAt": "2026-10-02T22:53:59.520634+00:00",
-      "outputSha256": "8199e53feb76893444e631fda5fa1e48cbefa69d8e952a0f958a225cd4c82285",
-      "raw": 93824
+      "compilerSha256": "53867299fb54d3d46cfeea0889b202050dac90f85224ed821031d048285465a1",
+      "configSha256": "807cdeae54f29580a7d6b8d31cc90f6d5779857c5c3f5a18f03011e339a5f131",
+      "measuredAt": "2026-11-28T11:29:26.999Z",
+      "outputSha256": "7644afb56b4ed0ceb14282d1ea9b93d06bd0e11f14cc380b75121ec12f98c2bd",
+      "raw": 93430,
+      "gzip9": 32507,
+      "brotli11": 28760
     }
   ],
   "upstream": {
